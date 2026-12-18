@@ -8,10 +8,6 @@
 
     <link rel="stylesheet"
       href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-    <!-- jQuery library -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
-    <!-- Latest compiled JavaScript -->
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
     <link rel="stylesheet" href="../style.css">
     <meta name="keywords" content="debugging, program analysis, formal methods, computability">
     <meta name="description" content="Can Debuggers Think Like Humans? Abstract Debugging - 2025-08-01">
@@ -26,13 +22,12 @@
       <div class="container">
           <div class="navbar-header">
               <a class="navbar-brand" href="../index.html">
-                  <div class="d-flex align-items-center">
-                      <img src="../img/perfil-logo.jpg" alt="João Alvim">
-                      <span class="ml-auto">João Alvim</span>
-                  </div>
+                  <img src="../img/perfil-logo.jpg" alt="João Alvim">
+                  <span>João Alvim</span>
               </a>
           </div>
           <ul class="nav navbar-nav navbar-right">
+              <li><a href="../projects.html">Projects</a></li>
               <li><a href="../blog.html">Blog</a></li>
               <li><a href="../vitae.html">Curriculum Vitæ</a></li>
               <li><a href="../contact.html">Contact</a></li>
@@ -54,6 +49,7 @@
 <p>Similarly, <a href="https://dl.acm.org/doi/10.1145/3689492.3690053">Abstract Debuggers</a> enable developers to explore abstract program states and reason with assumptions that apply to all possible executions of a program. Abstractions allow us to consider entire categories chunks of behaviors rather than individual execution paths. Abstract debugging shifts the perspective toward reasoning about program behavior based on its abstraction and over-approximations of the program's behavior. Which contrasts with common debuggers, which show results from the executions that are run.</p>
 <p>Is this technique actually better for refining hypotheses about programs by exploring the results of all possible execution paths? </p>
 <p>One may argue that abstract debuggers are wrong as they may reach somewhat incorrect results due to over-approximations. We might reach an abstraction that is impossible to reach on the concrete original program. Even if "wrong" I believe that they're still useful because humans still find meaning in "incorrect" things such as analogies. Even quantum-mechanics, besides ultra precise prediction does not vividly correspond to nature, and still people use it.</p>
+<p>During my master's thesis I built an abstract debugger for WebAssembly. You can <a href="../wasm-debugger/index.html">try it here</a>.</p>
     <br>
     <br>
     </div>

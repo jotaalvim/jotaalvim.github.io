@@ -24,10 +24,6 @@ def head(prefix, title, extra='', container='content'):
 
     <link rel="stylesheet"
       href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-    <!-- jQuery library -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
-    <!-- Latest compiled JavaScript -->
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
     <link rel="stylesheet" href="{prefix}style.css">
 {extra}  </head>
 
@@ -37,13 +33,12 @@ def head(prefix, title, extra='', container='content'):
       <div class="container">
           <div class="navbar-header">
               <a class="navbar-brand" href="{prefix}index.html">
-                  <div class="d-flex align-items-center">
-                      <img src="{prefix}img/perfil-logo.jpg" alt="João Alvim">
-                      <span class="ml-auto">{SITE_TITLE}</span>
-                  </div>
+                  <img src="{prefix}img/perfil-logo.jpg" alt="João Alvim">
+                  <span>{SITE_TITLE}</span>
               </a>
           </div>
           <ul class="nav navbar-nav navbar-right">
+              <li><a href="{prefix}projects.html">Projects</a></li>
               <li><a href="{prefix}blog.html">Blog</a></li>
               <li><a href="{prefix}vitae.html">Curriculum Vitæ</a></li>
               <li><a href="{prefix}contact.html">Contact</a></li>

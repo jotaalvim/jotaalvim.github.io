@@ -54,6 +54,15 @@ p {
     font-size: 25px;  
 }
 
+/* four links at full size wrap onto a second line on a tablet */
+@media (min-width: 768px) and (max-width: 991px) {
+    .navbar-nav li a,
+    .navbar-brand span {
+        font-size: 20px;
+        white-space: nowrap;
+    }
+}
+
 code {
     white-space: pre;
 }
@@ -246,4 +255,75 @@ code {
 .content img {
     max-width: 100%;
     height: auto;
+}
+
+/* ---------- projects ---------- */
+
+/* own projects on the left, vibe coded on the right; stacked on a phone */
+.project-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: start;
+}
+
+@media (max-width: 767px) {
+    .project-columns {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+}
+
+.project-columns h1 {
+    margin: 10px 0 6px;
+    font-size: 28px;
+}
+
+/* name on the left, links on the right, description underneath */
+.project {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 12px;
+    align-items: baseline;
+    padding: 7px 2px;
+    border-bottom: 1px solid #eee;
+}
+
+.project h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.project h3 small {
+    margin-left: 4px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* the title is the project's main link (demo, site or code) */
+.project h3 a {
+    color: inherit;
+}
+
+.project h3 a:hover,
+.project h3 a:focus {
+    color: #23527c;
+    text-decoration: underline;
+}
+
+.project p {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.35;
+}
+
+.project .project-links {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.project .project-links a {
+    margin-left: 10px;
+    font-size: 14px;
 }
